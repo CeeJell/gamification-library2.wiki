@@ -1,3 +1,5 @@
+Achievements show progress in chosen segment.
+
 ### Components in Achievement: 
 
 * **id** - number (id for the achievement)
