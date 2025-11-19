@@ -1,1 +1,20 @@
-Welcome to the gamification-library2 wiki!
+# Welcome to the Gamification Library Wiki!
+## How to customize components:
+Each Component works as a React-Component, you add it with <_Component_>
+The Components have a few Props that you can change, see example of an Achievement below:
+
+<Achievement <br>
+&emsp;   title={achievement.title} // Value gathered from the variable _achievement_ <br>
+&emsp;   description={"This is a description"} // Value in form of a String <br>
+&emsp;   picture="https://www.hig.se/images/18.3fe7d2ca18fa413482f1d29b/1716816485390/HiG-eng-original.png" // Link to picture that the achievement will show <br>
+&emsp;   percentage={highscore / achievement.goal * 100} // Calculated progress percentage based on highscore and goal value > <br> </pre>
+</Achievement
+
+***
+## Every components and its parts:
+#### [Achievement](https://github.com/CeeJell/gamification-library2/wiki/Achievement)
+#### [AchievementList](https://github.com/CeeJell/gamification-library2/wiki/AchievementList)
+#### [FriendList](https://github.com/CeeJell/gamification-library2/wiki/FriendList)
+#### [Profile](https://github.com/CeeJell/gamification-library2/wiki/Profile)
+#### [ProfilePage](https://github.com/CeeJell/gamification-library2/wiki/ProfilePage)
+#### [ProgressBar](https://github.com/CeeJell/gamification-library2/wiki/ProgressBar)
