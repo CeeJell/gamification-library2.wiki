@@ -1,4 +1,13 @@
 # Welcome to the Gamification Library Wiki!
+
+## Every components and its parts: 
+**[Achievement](https://github.com/CeeJell/gamification-library2/wiki/Achievement)** <br>
+**[AchievementList](https://github.com/CeeJell/gamification-library2/wiki/AchievementList)** <br>
+**[FriendList](https://github.com/CeeJell/gamification-library2/wiki/FriendList)** <br>
+**[Profile](https://github.com/CeeJell/gamification-library2/wiki/Profile)** <br>
+**[ProfilePage](https://github.com/CeeJell/gamification-library2/wiki/ProfilePage)** <br>
+**[ProgressBar](https://github.com/CeeJell/gamification-library2/wiki/ProgressBar)** <br>
+
 ## How to customize components:
 Each Component works as a React-Component, you add it with <_Component_>
 The Components have a few Props that you can change, see example of an Achievement below:
@@ -11,10 +20,3 @@ The Components have a few Props that you can change, see example of an Achieveme
 </**Achievement**>
 
 ***
-## Every components and its parts:
-#### [Achievement](https://github.com/CeeJell/gamification-library2/wiki/Achievement)
-#### [AchievementList](https://github.com/CeeJell/gamification-library2/wiki/AchievementList)
-#### [FriendList](https://github.com/CeeJell/gamification-library2/wiki/FriendList)
-#### [Profile](https://github.com/CeeJell/gamification-library2/wiki/Profile)
-#### [ProfilePage](https://github.com/CeeJell/gamification-library2/wiki/ProfilePage)
-#### [ProgressBar](https://github.com/CeeJell/gamification-library2/wiki/ProgressBar)
