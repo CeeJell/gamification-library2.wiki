@@ -1,4 +1,4 @@
-FriendListis meant to serve as an easy to use component to fit every profile/friend in.
+FriendList is meant to serve as an easy to use component to fit every profile/friend in.
 
 ### Components in FriendList: 
 
