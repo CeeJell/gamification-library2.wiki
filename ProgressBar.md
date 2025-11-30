@@ -5,6 +5,7 @@ ProgressBar is a basic Progress bar component.
 * percentage - number (percentage of completion)
 
 ### Customize with:
+* componentStyle
 * sliderStyle
 * textStyle
 
