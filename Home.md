@@ -24,7 +24,7 @@ Each Component is almost fully customizable as each part in the component has a 
 
 <_Achievement_ <br> 
 &emsp;   **borderStyle={{borderColor: 'black'}}**&emsp; // Border Color changed to black (note the double curly brackets.) <br>
-&emsp;   **progressbarStyle={{accentColor: 'blue'}}**&emsp; // Progress Bar Color changed to blue (note the double curly brackets.) <br>
+&emsp;   **progressbarSliderStyle={{accentColor: 'blue'}}**&emsp; // Progress Bar Color changed to blue (note the double curly brackets.) <br>
 &emsp;   title={achievement.title}  <br>
 &emsp;   description={"This is a description"} <br>
 &emsp;   picture="https://www.hig.se/images/18.3fe7d2ca18fa413482f1d29b/1716816485390/HiG-eng-original.png" <br>
