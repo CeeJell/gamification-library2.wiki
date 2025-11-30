@@ -16,5 +16,5 @@ none of the components are mandatory.
 * pictureStyle
 * titleStyle
 * descriptionStyle
-* progressbarStyle
-
+* progressbarSliderStyle
+* progressbarTextStyle
